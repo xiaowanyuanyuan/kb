@@ -656,6 +656,65 @@
   .sync-status.ok{color:#2b8a3e;border-color:#b2f2bb;background:#ebfbee}
   #syncBadge{border:0;background:none;padding:0;font:inherit;color:var(--primary);cursor:pointer;text-decoration:underline}
   @media (max-width:900px){ .sync-form input{font-size:16px} }
+  /* ---------- AI 讲题（DeepSeek） ---------- */
+  .ai-open-btn{border-color:#d0bfff;color:#5f3dc4;background:#f8f4ff;font-weight:700}
+  .ai-open-btn:hover{background:#f3ecff;border-color:#b197fc;color:#5f3dc4}
+  .q-ai-row{margin-top:10px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .ai-modal [hidden]{display:none !important}
+  .ai-head{display:flex;flex-direction:column;gap:1px}
+  .ai-sub{font-size:11.5px;color:var(--text-3);font-weight:400}
+  .ai-body{background:var(--surface)}
+  .ai-context{font-size:12px;color:var(--text-2);background:var(--surface-2);border:1px solid var(--border);border-radius:9px;padding:8px 11px;line-height:1.65;display:flex;flex-direction:column;gap:2px}
+  .ai-context b{color:var(--text);font-weight:700}
+  .ai-ctx-stem{color:var(--text-3);word-break:break-word}
+  .ai-msgs{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+  .ai-msg{display:flex;flex-direction:column;max-width:100%}
+  .ai-msg.user{align-items:flex-end}
+  .ai-msg.user .ai-bubble{background:var(--primary);color:#fff;border-radius:12px 12px 4px 12px;padding:8px 12px;font-size:13.5px;line-height:1.65;max-width:88%;white-space:pre-wrap;word-break:break-word}
+  .ai-msg.bot{align-items:flex-start;gap:6px}
+  .ai-msg.bot .ai-bubble{background:var(--surface-2);border:1px solid var(--border);border-radius:12px 12px 12px 4px;padding:10px 13px;font-size:13.5px;line-height:1.8;white-space:pre-wrap;word-break:break-word;max-width:100%;width:100%}
+  .ai-bubble b{font-weight:700;color:var(--text)}
+  .ai-bubble code{background:#eef1f8;border-radius:4px;padding:0 4px;font-size:12.5px}
+  .ai-wait{color:var(--text-3)}
+  .ai-err{background:#fff5f5 !important;border-color:#ffc9c9 !important;color:#c92a2a !important}
+  .ai-err-line{font-size:12px;color:#c92a2a;line-height:1.6;word-break:break-word}
+  .ai-think{border:1px solid var(--border);border-radius:10px;padding:6px 10px;background:var(--surface-2);font-size:12px;color:var(--text-2);width:100%}
+  .ai-think summary{cursor:pointer;color:var(--text-3);font-size:12px;font-weight:600}
+  .ai-think-body{white-space:pre-wrap;word-break:break-word;margin-top:4px;line-height:1.7;max-height:180px;overflow:auto}
+  .ai-cursor{display:inline-block;width:7px;height:14px;background:var(--primary);margin-left:2px;vertical-align:-2px;border-radius:1px;animation:aibl 1s steps(2) infinite}
+  @keyframes aibl{50%{opacity:0}}
+  .ai-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .ai-chip{border:1px solid var(--border);background:var(--surface);border-radius:16px;padding:6px 12px;font-size:12.5px;color:var(--text-2);font-weight:600}
+  .ai-chip:hover{border-color:var(--primary);color:var(--primary);background:var(--primary-soft)}
+  .ai-chip-ghost{color:var(--text-3);font-weight:500}
+  .ai-setup{border:1px dashed var(--border-strong);border-radius:10px;padding:12px 14px;background:var(--surface-2);margin-top:10px}
+  .ai-setup-title{font-size:13.5px;font-weight:700;margin-bottom:4px}
+  .ai-setup p{margin:0 0 10px;font-size:12px;color:var(--text-2);line-height:1.7}
+  .ai-setup code{background:#fff;border:1px solid var(--border);border-radius:4px;padding:0 4px;font-size:11.5px}
+  .ai-setup-row{display:flex;gap:8px}
+  .ai-setup-row input{flex:1;min-width:0;padding:9px 11px;border:1px solid var(--border);border-radius:8px;font-size:13px;background:var(--surface);color:var(--text)}
+  .ai-setup-row input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(59,91,219,.12)}
+  .ai-setup-row .btn{min-height:38px;white-space:nowrap}
+  .ai-setup-msg{font-size:12px;color:#c92a2a;margin-top:6px}
+  .ai-foot{align-items:flex-end;gap:8px}
+  .ai-foot textarea{flex:1;min-width:0;resize:none;border:1px solid var(--border);border-radius:9px;padding:9px 11px;font-size:13.5px;line-height:1.5;min-height:40px;max-height:110px;background:var(--surface);color:var(--text);outline:none}
+  .ai-foot textarea:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(59,91,219,.12)}
+  .ai-foot .btn{min-height:40px;white-space:nowrap}
+  .data-panel p a, .ai-setup p a{color:var(--primary);word-break:break-all}
+  .sync-form select{padding:8px 10px;border:1px solid var(--border);border-radius:8px;font-size:13px;background:var(--surface);color:var(--text);width:100%}
+  .sync-form select:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(59,91,219,.12)}
+  @media(max-width:640px){
+    .ai-modal .modal-body{padding:12px 14px}
+    .ai-setup-row{flex-direction:column}
+    .ai-setup-row .btn{min-height:44px}
+    #aiQuickKey, .ai-foot textarea, #aiModelSelect{font-size:16px}
+    .ai-foot{padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+    .ai-foot .btn{flex:0 0 auto;min-width:66px;min-height:44px;padding:8px 12px}
+    .ai-foot textarea{min-height:44px}
+    .ai-chip{padding:8px 12px}
+    .ai-msg.bot .ai-bubble{font-size:14px;line-height:1.85}
+    .ai-open-btn{min-height:40px}
+  }
 </style>
 </head>
 <body>
@@ -966,6 +1025,20 @@
           </div>
         </div>
       </div>
+      <div class="data-panel" id="aiPanel">
+        <h4>AI 讲题（DeepSeek）</h4>
+        <p>在题目或知识点页面点「✦ 问 AI」，把这道题发给 DeepSeek 分步讲解。到 <a href="https://platform.deepseek.com/api_keys" target="_blank" rel="noopener noreferrer">platform.deepseek.com</a> → API keys 创建一个 Key（sk-… 开头）粘贴到下面。Key 只保存在这台设备的浏览器里，不会写进 GitHub、不会随云同步上传，也不会进入导出的备份文件。</p>
+        <div class="sync-form">
+          <label>DeepSeek API Key（sk-…）<input id="aiKeyInput" type="password" placeholder="首次填写或换 Key 时粘贴到这里" autocomplete="off" spellcheck="false"></label>
+          <label>模型<select id="aiModelSelect"><option value="deepseek-chat">deepseek-chat（速度快，日常讲题）</option><option value="deepseek-reasoner">deepseek-reasoner（深度思考，数学难题更稳，稍慢）</option></select></label>
+          <div class="data-actions">
+            <button class="btn btn-sm btn-primary" type="button" id="btnAiSave">保存 AI 设置</button>
+            <button class="btn btn-sm" type="button" id="btnAiTest">测试连接</button>
+            <button class="btn btn-sm" type="button" id="btnAiClear">清除 AI Key</button>
+            <span id="aiMsg" style="font-size:12px;align-self:center;color:var(--text-3)"></span>
+          </div>
+        </div>
+      </div>
       <div class="data-panel">
         <h4>导出备份</h4>
         <p>建议每周导出一次，复习成果不丢失。</p>
@@ -1033,6 +1106,35 @@
     <div class="modal-head"><h3 id="vqHead">单词自测</h3><button class="close-btn" data-close="vocabQuizOverlay">×</button></div>
     <div class="modal-body" id="vqBody"></div>
     <div class="modal-foot"><button class="btn" data-close="vocabQuizOverlay">结束自测</button></div>
+  </div>
+</div>
+
+<!-- AI 讲题（DeepSeek） -->
+<div class="overlay" id="aiOverlay">
+  <div class="modal ai-modal" style="max-width:660px">
+    <div class="modal-head">
+      <div class="ai-head"><h3 id="aiTitle">✦ AI 讲题</h3><span class="ai-sub" id="aiSub">DeepSeek · deepseek-chat</span></div>
+      <button class="close-btn" type="button" data-close="aiOverlay">×</button>
+    </div>
+    <div class="modal-body ai-body" id="aiBody">
+      <div class="ai-context" id="aiContext"></div>
+      <div class="ai-setup" id="aiSetup" hidden>
+        <div class="ai-setup-title">先填一个 DeepSeek API Key，才能开始讲题</div>
+        <p>登录 <a href="https://platform.deepseek.com/api_keys" target="_blank" rel="noopener noreferrer">platform.deepseek.com</a> → API keys → 创建 API key（需要先在「充值」里放一点余额），复制 <code>sk-…</code> 粘贴到下面。Key 只保存在这台设备的浏览器里，不上传、不同步；以后可以在「数据管理 → AI 讲题」里更换。</p>
+        <div class="ai-setup-row">
+          <input id="aiQuickKey" type="password" placeholder="sk-..." autocomplete="off" spellcheck="false">
+          <button type="button" class="btn btn-sm btn-primary" id="btnAiQuickSave">保存并开始讲题</button>
+        </div>
+        <div class="ai-setup-msg" id="aiQuickMsg"></div>
+      </div>
+      <div class="ai-msgs" id="aiMsgs" hidden></div>
+      <div class="ai-chips" id="aiChips" hidden></div>
+    </div>
+    <div class="modal-foot ai-foot" id="aiFoot" hidden>
+      <textarea id="aiInput" rows="1" placeholder="继续追问…（Enter 发送）"></textarea>
+      <button type="button" class="btn btn-sm" id="aiStop" hidden>停止</button>
+      <button type="button" class="btn btn-sm btn-primary" id="aiSend">发送</button>
+    </div>
   </div>
 </div>
 
@@ -1371,6 +1473,7 @@
         <span style="font-size:12px;color:var(--text-3)">${esc(it.subject)}${it.chapter ? ' · ' + esc(it.chapter) : ''}</span>
         <span class="spacer"></span>
         ${idx > -1 ? `<span style="font-size:12px;color:var(--text-3)">${idx + 1} / ${list.length}</span>` : ''}
+        <button type="button" class="btn btn-sm ai-open-btn" data-kp="ai">✦ 问 AI 讲这节</button>
         <button type="button" class="btn btn-sm" data-kp="edit">编辑</button>
       </div>
       <div class="kp-scroll" id="kpScroll">
@@ -1885,6 +1988,7 @@
         <div class="q-stem">${esc(q.stem)}</div>
         ${body}
         ${ansHtml}
+        <div class="q-ai-row"><button type="button" class="btn btn-sm ai-open-btn" id="btnAskAi">✦ 问 AI：不会 / 想听详细讲解</button><span class="hint-txt">把题干、答案和你的笔记发给 DeepSeek 分步讲</span></div>
         <div class="q-note">
           <div class="q-note-head"><label for="qNoteInput">我的笔记</label><span class="note-state" id="noteState">${esc(noteState)}</span></div>
           <textarea id="qNoteInput" placeholder="记三件事最有用：① 这题我卡在哪一步；② 正确思路的关键一句；③ 下次遇到同类题先想什么。">${esc(noteTxt)}</textarea>
@@ -1919,6 +2023,8 @@
     });
     const noteEl = $('qNoteInput');
     if(noteEl) noteEl.addEventListener('input', ()=>{ const rr = ensureRec(q.id); rr.note = noteEl.value; rr.updatedAt = now(); saveQprogSoon(); });
+    const askAiBtn = $('btnAskAi');
+    if(askAiBtn) askAiBtn.onclick = ()=>openAiQuestion(q.id);
   }
 
   /* ---------- 答题进度 / 导航 ---------- */
@@ -2482,7 +2588,7 @@
     items.forEach(x=>syncTomb('item', x.id));
     items = []; save(); render(); $('dataOverlay').classList.remove('show'); toast('已清空全部数据');
   };
-  function openData(){ syncUiUpdate(); $('dataOverlay').classList.add('show'); }
+  function openData(){ syncUiUpdate(); aiPanelUi(); $('dataOverlay').classList.add('show'); }
   $('btnData').onclick = openData; $('btnDataFoot').onclick = openData;
   $('btnReview').onclick = startReview;
   $('btnAdd').onclick = ()=>openEdit();
@@ -2930,6 +3036,8 @@
   document.querySelectorAll('.overlay').forEach(ov=>ov.addEventListener('click',e=>{ if(e.target===ov) ov.classList.remove('show'); }));
   document.addEventListener('click', e=>{
     if(e.target.closest('[data-clear-filters]')){ clearFilters(); return; }
+    const aiHit = e.target.closest('[data-ai]');
+    if(aiHit){ handleAiClick(aiHit); return; }
     const vsBtn = e.target.closest('[data-vs]');
     if(vsBtn){
       const row = vsBtn.closest('[data-vword]');
@@ -2962,6 +3070,7 @@
     if(kpBtn){
       const k = kpBtn.dataset.kp;
       if(k === 'back'){ closeKp(); return; }
+      if(k === 'ai'){ if(kpOpenId) openAiKp(kpOpenId); return; }
       if(k === 'edit'){ if(kpOpenId) openEdit(kpOpenId); return; }
       if(k === 'go'){ if(kpBtn.dataset.val) openKp(kpBtn.dataset.val); return; }
     }
@@ -3007,7 +3116,7 @@
   $('fSubject').onchange = syncChapters;
   $('clearFilters').onclick = clearFilters;
   document.addEventListener('keydown', e=>{
-    if(e.key==='Escape'){ document.querySelectorAll('.overlay.show').forEach(o=>o.classList.remove('show')); if($('kpPage').classList.contains('show')) closeKp(); }
+    if(e.key==='Escape'){ document.querySelectorAll('.overlay.show').forEach(o=>o.classList.remove('show')); if($('kpPage').classList.contains('show')) closeKp(); aiAbortIfBusy(); }
     if((e.ctrlKey||e.metaKey) && e.key.toLowerCase()==='k'){ e.preventDefault(); $('searchInput').focus(); $('searchInput').select(); }
     const tag = document.activeElement && document.activeElement.tagName;
     if(!e.ctrlKey && !e.metaKey && !e.altKey && (e.key==='n'||e.key==='N') && !['INPUT','TEXTAREA','SELECT'].includes(tag) && !document.querySelector('.overlay.show') && !$('kpPage').classList.contains('show')){
@@ -3016,7 +3125,351 @@
     }
   });
 
-  load(); loadBank(); loadVocab(); render(); initSync();
+  /* ================= AI 讲题（DeepSeek，Key 只保存在本机） ================= */
+  const AI_CFG_KEY = 'sh_sanxiaosheng_ai_v1';
+  const AI_DEFAULT_API = 'https://api.deepseek.com';
+  const AI_MODELS = ['deepseek-chat', 'deepseek-reasoner'];
+  const AI_SYSTEM = '你是上海三校生（中职三年级）5 月高考的学科辅导老师，辅导语文、数学、外语。请用简体中文回答，讲解耐心、有条理，适合中职学生理解。数学式子用普通文本写清楚（如 x^2、√2、≤、∠ABC），不要用 LaTeX 的 $ 符号，不要输出 Markdown 表格。先讲思路和方法，再给结论，不要只甩一个答案。';
+  let aiCfg = {key:'', model:'deepseek-chat', api:''};
+  let ai = {open:false, kind:'q', msgs:[], busy:false, aborter:null, pin:true, repaint:0};
+  let aiTick = 0, aiInit = false;
+
+  function aiKeyClean(k){
+    return String(k == null ? '' : k).trim().replace(/^Bearer\s+/i, '').replace(/\s+/g, '');
+  }
+  function loadAiCfg(){
+    try{
+      const c = JSON.parse(localStorage.getItem(AI_CFG_KEY) || 'null');
+      if(c && typeof c === 'object') aiCfg = Object.assign(aiCfg, c);
+    }catch(e){}
+    if(AI_MODELS.indexOf(aiCfg.model) < 0) aiCfg.model = 'deepseek-chat';
+    aiCfg.key = aiKeyClean(aiCfg.key);
+    aiCfg.api = String(aiCfg.api || '');
+  }
+  function saveAiCfg(){ try{ localStorage.setItem(AI_CFG_KEY, JSON.stringify(aiCfg)); }catch(e){} }
+  function aiReady(){ return !!aiCfg.key; }
+  function aiEndpoint(){ return String(aiCfg.api || AI_DEFAULT_API).replace(/\/+$/, '') + '/chat/completions'; }
+  function aiModelDesc(){ return aiCfg.model === 'deepseek-reasoner' ? 'deepseek-reasoner（深度思考）' : 'deepseek-chat'; }
+  function aiMask(k){
+    const s = aiKeyClean(k);
+    if(s.length <= 8) return '已保存';
+    return s.slice(0, 6) + '…' + s.slice(-4);
+  }
+  function aiPanelUi(){
+    const st = $('aiMsg'); if(!st) return;
+    const sel = $('aiModelSelect'); if(sel) sel.value = aiCfg.model;
+    if(aiCfg.key){ st.textContent = '当前 Key：' + aiMask(aiCfg.key) + ' · 模型 ' + aiCfg.model; st.style.color = '#2b8a3e'; }
+    else { st.textContent = '还没保存 Key'; st.style.color = 'var(--text-3)'; }
+  }
+  function aiErrorOf(status, detail){
+    const extra = detail ? '：' + String(detail).replace(/\s+/g, ' ').slice(0, 110) : '';
+    if(status === 401) return 'DeepSeek API Key 无效或已失效，请到「数据管理 → AI 讲题」重新填写';
+    if(status === 402) return 'DeepSeek 账户余额不足，请到 platform.deepseek.com 充值后再试';
+    if(status === 429) return '请求太频繁了，等几秒再试一次';
+    if(status === 400 || status === 422) return '请求被 DeepSeek 拒绝（' + status + '）' + extra;
+    if(status >= 500) return 'DeepSeek 服务暂时繁忙（' + status + '），稍后再试';
+    return 'DeepSeek 返回错误 ' + status + extra;
+  }
+
+  /* ---- 发给 AI 的题目 / 知识点内容 ---- */
+  function aiQuestionPrompt(q, r){
+    r = r || {};
+    const lines = [];
+    lines.push('请帮我讲这道' + q.subject + '题。');
+    const meta = [];
+    if(q.chapter) meta.push('章节：' + q.chapter);
+    if(q.kp) meta.push('知识点：' + q.kp);
+    if(q.type) meta.push('题型：' + q.type);
+    meta.push('难度：' + (Q_DIFF[q.diff] || '基础'));
+    lines.push('【题目信息】' + meta.join('；'));
+    lines.push('【题干】\n' + q.stem);
+    if(Array.isArray(q.options) && q.options.length){
+      lines.push('【选项】\n' + q.options.map((o, i) => 'ABCDEF'[i] + '. ' + o).join('\n'));
+    }
+    lines.push('【标准答案】' + q.answer);
+    if(q.analysis) lines.push('【题库解析（供你参考）】' + q.analysis);
+    const mine = [];
+    if(typeof r.ans === 'string' && r.ans.trim()) mine.push('我的答案：' + r.ans.trim());
+    if(r.status === 'right') mine.push('我已经做对了');
+    else if(r.status === 'wrong') mine.push('我做错了 / 不会');
+    if(typeof r.note === 'string' && r.note.trim()) mine.push('我的笔记：' + r.note.trim());
+    if(mine.length) lines.push('【我的情况】' + mine.join('；'));
+    lines.push('【请你这样讲】\n① 用一两句话点明这道题考什么、关键公式或方法是什么；\n② 分步骤讲出完整解题过程，每一步说明「做什么、为什么」，不要跳步；\n③ 如果我做错了或不会，指出我最可能卡住 / 犯错的那一步，并提醒怎么避免；\n④ 最后用一两句话总结这类题的通用思路。\n请直接开始讲，不要只给答案。');
+    return lines.join('\n');
+  }
+  function aiKpPrompt(it){
+    const lines = [];
+    lines.push('请帮我讲懂这个知识点（' + it.subject + (it.chapter ? ' · ' + it.chapter : '') + '）。');
+    lines.push('【标题】' + it.title);
+    lines.push('【核心内容（来自我的知识库）】\n' + String(it.content || '').slice(0, 3000));
+    if(it.mistake) lines.push('【我的易错点】' + it.mistake);
+    lines.push('【请你这样讲】\n① 先用一句大白话说明这个知识点是什么、考试怎么考；\n② 把它拆成 2～4 个要点，逐条解释，必要时打个生活化的比方；\n③ 举一个典型例题（或常考题型），展示完整用法；\n④ 列出 1～2 个最容易犯的错误。\n讲解面向中职三年级、参加上海三校生高考的学生，语言通俗一点。');
+    return lines.join('\n');
+  }
+
+  /* ---- 轻量 Markdown → HTML（先转义，再只放行加粗 / 行内代码 / 标题） ---- */
+  function aiMd(s){
+    let h = esc(String(s == null ? '' : s));
+    h = h.replace(/```[a-zA-Z0-9_-]*\n?/g, '').replace(/```/g, '');
+    h = h.replace(/^[ \t]*#{1,6}[ \t]*(.+)$/gm, '<b>$1</b>');
+    h = h.replace(/^[ \t]*(?:---|\*\*\*|___)[ \t]*$/gm, '');
+    h = h.replace(/\*\*([^*\n]+)\*\*/g, '<b>$1</b>');
+    h = h.replace(/`([^`\n]+)`/g, '<code>$1</code>');
+    return h;
+  }
+
+  /* ---- 弹窗状态与渲染 ---- */
+  function aiPaint(forceScroll){
+    const ready = aiReady();
+    $('aiSub').textContent = 'DeepSeek · ' + aiModelDesc();
+    $('aiSetup').hidden = ready;
+    $('aiMsgs').hidden = !ready;
+    $('aiFoot').hidden = !ready;
+    const hasAns = ai.msgs.some(m => m.role === 'assistant' && (m.content || m.error || m.stopped));
+    $('aiChips').hidden = !(ready && !ai.busy && hasAns);
+    if(ready){
+      let h = '';
+      for(let i = 0; i < ai.msgs.length; i++){
+        const m = ai.msgs[i];
+        if(m.role === 'user'){ if(m.show) h += '<div class="ai-msg user"><div class="ai-bubble">' + esc(m.content) + '</div></div>'; continue; }
+        if(m.role !== 'assistant') continue;
+        let inner = '';
+        if(!m.content && !m.reasoning && !m.error && !m.stopped && m.streaming){
+          inner = '<div class="ai-bubble ai-wait">正在思考…</div>';
+        }else{
+          if(m.reasoning){
+            const thinking = m.streaming && !m.content;
+            inner += '<details class="ai-think"' + (thinking ? ' open' : '') + '><summary>' + (thinking ? '正在思考…' : '思考过程') + '</summary><div class="ai-think-body">' + esc(m.reasoning) + '</div></details>';
+          }
+          if(m.content) inner += '<div class="ai-bubble">' + aiMd(m.content) + (m.streaming ? '<span class="ai-cursor"></span>' : '') + '</div>';
+          if(m.error) inner += '<div class="ai-err-line">⚠ ' + esc(m.error) + '</div>';
+          if(m.stopped) inner += '<div class="ai-err-line" style="color:var(--text-3)">（已停止生成）</div>';
+          if(!inner) inner = '<div class="ai-bubble ai-wait">' + (m.streaming ? '正在思考…' : '（没有内容）') + '</div>';
+        }
+        h += '<div class="ai-msg bot">' + inner + '</div>';
+      }
+      $('aiMsgs').innerHTML = h;
+      const chips = ai.kind === 'q'
+        ? ['换个更简单的方法讲', '我到底错在哪一步？', '出一道同类题给我练', '这类题的套路是什么？']
+        : ['举个例子说明', '用更简单的话再讲一遍', '常考题型有哪些？', '出两道题考考我'];
+      $('aiChips').innerHTML = chips.map(t => '<button type="button" class="ai-chip" data-ai="chip" data-ai-text="' + esc(t) + '">' + esc(t) + '</button>').join('')
+        + '<button type="button" class="ai-chip ai-chip-ghost" data-ai="retry">↻ 重新生成</button>';
+    }
+    const send = $('aiSend'), stop = $('aiStop'), inp = $('aiInput');
+    if(send) send.disabled = ai.busy;
+    if(stop) stop.hidden = !ai.busy;
+    if(inp) inp.disabled = ai.busy;
+    if(ready && (ai.pin || forceScroll)){ const body = $('aiBody'); if(body) body.scrollTop = body.scrollHeight; }
+  }
+  function aiPaintSoon(){
+    if(ai.repaint) return;
+    ai.repaint = setTimeout(()=>{ ai.repaint = 0; if(ai.open) aiPaint(false); }, 70);
+  }
+  function aiReset(){
+    aiTick++;
+    if(ai.aborter){ try{ ai.aborter.abort(); }catch(e){} }
+    ai.aborter = null; ai.busy = false;
+    if(ai.repaint){ clearTimeout(ai.repaint); ai.repaint = 0; }
+  }
+  function aiAbortIfBusy(){ if(ai.aborter){ try{ ai.aborter.abort(); }catch(e){} } }
+
+  function aiOpenModal(){
+    ai.open = true; ai.pin = true;
+    $('aiOverlay').classList.add('show');
+    $('aiInput').value = '';
+    const qm = $('aiQuickMsg'); if(qm) qm.textContent = '';
+    aiPaint(true);
+    if(aiReady()){ aiStream(); }
+    else { setTimeout(()=>{ try{ const k = $('aiQuickKey'); if(k) k.focus(); }catch(e){} }, 60); }
+  }
+  function openAiQuestion(qid){
+    const q = getQ(qid); if(!q){ toast('题目不存在或已删除'); return; }
+    const r = qprog[qid] || {};
+    aiReset();
+    ai.kind = 'q'; ai.open = true;
+    ai.msgs = [{role:'user', content: aiQuestionPrompt(q, r), show:false}];
+    $('aiTitle').textContent = '✦ AI 讲题';
+    $('aiContext').innerHTML = '<b>' + esc(q.subject) + (q.chapter ? ' · ' + esc(q.chapter) : '') + (q.kp ? ' · ' + esc(q.kp) : '') + '</b><span class="ai-ctx-stem">' + esc(q.stem.length > 96 ? q.stem.slice(0, 96) + '…' : q.stem) + '</span>';
+    aiOpenModal();
+  }
+  function openAiKp(id){
+    const it = items.find(x => x.id === id); if(!it){ toast('知识点不存在或已删除'); return; }
+    aiReset();
+    ai.kind = 'kp'; ai.open = true;
+    ai.msgs = [{role:'user', content: aiKpPrompt(it), show:false}];
+    $('aiTitle').textContent = '✦ AI 讲知识点';
+    $('aiContext').innerHTML = '<b>' + esc(it.subject) + (it.chapter ? ' · ' + esc(it.chapter) : '') + '</b><span class="ai-ctx-stem">' + esc(it.title) + '</span>';
+    aiOpenModal();
+  }
+
+  /* ---- 流式请求 DeepSeek ---- */
+  async function aiStream(){
+    if(!aiReady() || ai.busy || !ai.open) return;
+    const m = {role:'assistant', content:'', reasoning:'', streaming:true, stopped:false, error:''};
+    ai.msgs.push(m);
+    ai.busy = true;
+    const streamNo = ++aiTick;
+    ai.pin = true;
+    aiPaint(true);
+    const ctl = new AbortController(); ai.aborter = ctl;
+    let reader = null;
+    try{
+      const payload = {
+        model: aiCfg.model, stream: true,
+        messages: [{role:'system', content: AI_SYSTEM}].concat(ai.msgs.filter(x => x !== m).map(x => ({role: x.role, content: x.content})))
+      };
+      const res = await fetch(aiEndpoint(), {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json', 'Authorization': 'Bearer ' + aiCfg.key},
+        body: JSON.stringify(payload), signal: ctl.signal
+      });
+      if(!res.ok){
+        let detail = ''; try{ const j = await res.json(); detail = (j && j.error && j.error.message) || ''; }catch(e){}
+        throw new Error(aiErrorOf(res.status, detail));
+      }
+      if(!res.body || !res.body.getReader) throw new Error('当前浏览器不支持流式读取，请换用新版 Chrome / Edge / Safari');
+      reader = res.body.getReader();
+      const dec = new TextDecoder();
+      let buf = '';
+      for(;;){
+        const step = await reader.read();
+        if(step.done) break;
+        buf += dec.decode(step.value, {stream: true});
+        let nl;
+        while((nl = buf.indexOf('\n')) >= 0){
+          const line = buf.slice(0, nl).trim();
+          buf = buf.slice(nl + 1);
+          if(!line || line.charAt(0) === ':') continue;
+          if(line.indexOf('data:') !== 0) continue;
+          const data = line.slice(5).trim();
+          if(data === '[DONE]') continue;
+          let j = null; try{ j = JSON.parse(data); }catch(e){ continue; }
+          if(j && j.error) throw new Error('DeepSeek 返回错误：' + String(j.error.message || '').replace(/\s+/g, ' ').slice(0, 110));
+          const ch = j && j.choices && j.choices[0];
+          const d = (ch && (ch.delta || ch.message)) || {};
+          let changed = false;
+          if(typeof d.reasoning_content === 'string' && d.reasoning_content){ m.reasoning += d.reasoning_content; changed = true; }
+          if(typeof d.content === 'string' && d.content){ m.content += d.content; changed = true; }
+          if(changed) aiPaintSoon();
+        }
+      }
+      if(!m.content && !m.reasoning && !m.stopped){ m.error = 'AI 没有返回内容，请点「重新生成」再试一次'; }
+    }catch(err){
+      if(err && (err.name === 'AbortError' || /aborted/i.test(String(err.message || '')))){
+        m.stopped = true;
+      }else{
+        const raw = (err && err.message) ? String(err.message) : '';
+        m.error = (!raw || /Failed to fetch|NetworkError|Load failed|network/i.test(raw)) ? '网络连接失败，无法访问 DeepSeek，请检查网络后重试' : raw;
+      }
+    }finally{
+      if(reader){ try{ reader.cancel(); }catch(e){} }
+      m.streaming = false;
+      if(streamNo === aiTick){
+        ai.busy = false; ai.aborter = null;
+        if(ai.repaint){ clearTimeout(ai.repaint); ai.repaint = 0; }
+        if(ai.open) aiPaint(false);
+      }
+    }
+  }
+  function aiSend(text){
+    const t = String(text == null ? '' : text).trim();
+    if(!t || !ai.open) return;
+    if(!aiReady()){ toast('请先填写 DeepSeek API Key'); return; }
+    if(ai.busy){ toast('AI 正在回答，稍等一下'); return; }
+    ai.msgs.push({role:'user', content:t, show:true});
+    ai.pin = true;
+    aiPaint(false);
+    aiStream();
+  }
+  function aiRetry(){
+    if(ai.busy || !ai.open || !aiReady()) return;
+    while(ai.msgs.length > 1 && ai.msgs[ai.msgs.length - 1].role === 'assistant') ai.msgs.pop();
+    ai.pin = true;
+    aiPaint(false);
+    aiStream();
+  }
+  function handleAiClick(el){
+    const a = el.dataset.ai;
+    if(a === 'chip'){ aiSend(el.dataset.aiText || ''); }
+    else if(a === 'retry'){ aiRetry(); }
+  }
+
+  async function aiTestKey(){
+    const msg = $('aiMsg'); if(!msg) return;
+    msg.style.color = 'var(--text-2)'; msg.textContent = '正在测试连接…';
+    try{
+      const res = await fetch(aiEndpoint(), {
+        method: 'POST', headers: {'Content-Type': 'application/json', 'Authorization': 'Bearer ' + aiCfg.key},
+        body: JSON.stringify({model: aiCfg.model, stream:false, max_tokens:16, messages:[{role:'user', content:'请只回复：收到'}]})
+      });
+      if(!res.ok){
+        let detail = ''; try{ const j = await res.json(); detail = (j && j.error && j.error.message) || ''; }catch(e){}
+        throw new Error(aiErrorOf(res.status, detail));
+      }
+      const j = await res.json();
+      const txt = (j && j.choices && j.choices[0] && j.choices[0].message && j.choices[0].message.content) || '';
+      msg.style.color = '#2b8a3e';
+      msg.textContent = '连接成功 ✓ 模型回复：' + (String(txt).trim().slice(0, 18) || '（空）');
+    }catch(err){
+      let m = (err && err.message) ? err.message : '连接失败';
+      if(/Failed to fetch|NetworkError|Load failed|network/i.test(m)) m = '网络连接失败，无法访问 DeepSeek';
+      msg.style.color = '#c92a2a'; msg.textContent = '连接失败：' + m;
+    }
+  }
+
+  function initAi(){
+    if(aiInit) return; aiInit = true;
+    loadAiCfg(); aiPanelUi();
+    const inp = $('aiKeyInput'), sel = $('aiModelSelect'), msg = $('aiMsg');
+    function applyInputs(){
+      if(sel && AI_MODELS.indexOf(sel.value) >= 0) aiCfg.model = sel.value;
+      const typed = aiKeyClean(inp && inp.value);
+      if(typed){ aiCfg.key = typed; if(inp) inp.value = ''; }
+    }
+    if($('btnAiSave')) $('btnAiSave').onclick = ()=>{
+      applyInputs();
+      if(!aiCfg.key){ if(msg){ msg.style.color = '#c92a2a'; msg.textContent = '请先粘贴 DeepSeek API Key（sk-… 开头）'; } return; }
+      saveAiCfg(); aiPanelUi(); if(ai.open && aiReady()) aiPaint(false);
+      toast('AI 设置已保存（只存在这台设备）');
+    };
+    if($('btnAiTest')) $('btnAiTest').onclick = ()=>{
+      applyInputs();
+      if(!aiCfg.key){ if(msg){ msg.style.color = '#c92a2a'; msg.textContent = '请先粘贴 DeepSeek API Key（sk-… 开头）'; } return; }
+      saveAiCfg(); aiPanelUi(); aiTestKey();
+    };
+    if($('btnAiClear')) $('btnAiClear').onclick = ()=>{
+      aiCfg.key = ''; saveAiCfg(); aiPanelUi();
+      if(ai.open && aiReady() === false) aiPaint(false);
+      toast('已清除 AI Key');
+    };
+    const qk = $('aiQuickKey'), qbtn = $('btnAiQuickSave'), qmsg = $('aiQuickMsg');
+    function quickSave(){
+      const k = aiKeyClean(qk && qk.value);
+      if(!k){ if(qmsg) qmsg.textContent = '请先粘贴 DeepSeek API Key（sk-… 开头）'; if(qk){ try{ qk.focus(); }catch(e){} } return; }
+      aiCfg.key = k; saveAiCfg();
+      if(qk) qk.value = ''; if(qmsg) qmsg.textContent = '';
+      aiPanelUi(); aiPaint(false);
+      if(ai.open && !ai.busy) aiStream();
+    }
+    if(qbtn) qbtn.onclick = quickSave;
+    if(qk) qk.addEventListener('keydown', e=>{ if(e.key === 'Enter' && !e.isComposing && e.keyCode !== 229){ e.preventDefault(); quickSave(); } });
+    const sendBtn = $('aiSend'), stopBtn = $('aiStop'), input = $('aiInput');
+    if(sendBtn) sendBtn.onclick = ()=>{ const t = input.value.trim(); if(!t){ try{ input.focus(); }catch(e){} return; } input.value = ''; aiSend(t); };
+    if(stopBtn) stopBtn.onclick = aiAbortIfBusy;
+    if(input) input.addEventListener('keydown', e=>{
+      if(e.key === 'Enter' && !e.shiftKey && !e.isComposing && e.keyCode !== 229){
+        e.preventDefault(); const t = input.value.trim(); if(!t) return; input.value = ''; aiSend(t);
+      }
+    });
+    const acl = document.querySelector('#aiOverlay [data-close]');
+    if(acl) acl.addEventListener('click', aiAbortIfBusy);
+    const aov = $('aiOverlay');
+    if(aov) aov.addEventListener('click', e=>{ if(e.target === aov) aiAbortIfBusy(); });
+    const abd = $('aiBody');
+    if(abd) abd.addEventListener('scroll', ()=>{ const b = $('aiBody'); ai.pin = (b.scrollHeight - b.scrollTop - b.clientHeight) < 80; }, {passive:true});
+  }
+
+  load(); loadBank(); loadVocab(); render(); initSync(); initAi();
 })();
 </script>
 </body>
